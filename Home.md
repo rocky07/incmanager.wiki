@@ -2,7 +2,8 @@ Welcome to the incmanager wiki!
 Project specifics
 
 Users should be able to create incidents / problems and changes
-* incidents can be assigned to groups
+* incidents can be assigned to groups default and overides
+* incidents may be created from emails
 
 user can claim these incidents/problems and work on it
 * users are able to update status of these incidents
@@ -10,5 +11,10 @@ user can claim these incidents/problems and work on it
 
 incidents subscribe to an SLA
 
-SLA invokes email triggers & breach alerts
+Reports and alerts:
+SLA invokes email triggers & breach alerts 
+breach reports should be made available to team & managers
+
+
+
 
