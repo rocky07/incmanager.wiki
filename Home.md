@@ -12,8 +12,8 @@ user can claim these incidents/problems and work on it
 incidents subscribe to an SLA
 
 Reports and alerts:
-SLA invokes email triggers & breach alerts 
-breach reports should be made available to team & managers
+*SLA invokes email triggers & breach alerts 
+*breach reports should be made available to team & managers
 
 
 
